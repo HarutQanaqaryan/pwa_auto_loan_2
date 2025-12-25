@@ -15,7 +15,7 @@ const StyledSteps = styled(Steps)`
 
 export const LoanRegistration = () => {
   const { currentLoan } = useMainContext();
-  const [currentStep, setCurrentStep] = useState(2);
+  const [currentStep, setCurrentStep] = useState(1);
   const { translate } = useTranslate();
 
   const stepComponent = useMemo(() => {
